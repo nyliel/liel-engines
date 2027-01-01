@@ -1,0 +1,49 @@
+{
+  "engine": {"name": "Liel Media Engine", "short": "LME", "version": "1.0.0"},
+  "phases": [
+    {"id": "01", "title": "Research", "workflow": "creative", "tasks": [
+      {"id": "understand", "label": "Understand your business"},
+      {"id": "branding", "label": "Study your website and branding"},
+      {"id": "references", "label": "Review your reference posts"},
+      {"id": "successful", "label": "Find successful posts"},
+      {"id": "why", "label": "Understand what makes them work"},
+      {"id": "findings", "label": "Save research findings"}]},
+    {"id": "02", "title": "Design", "workflow": "creative", "tasks": [
+      {"id": "learn", "label": "Learn your brand's design style"},
+      {"id": "adapt", "label": "Adapt references to your brand"},
+      {"id": "examples", "label": "Create example posts"},
+      {"id": "match", "label": "Check designs match your brand"}]},
+    {"id": "03", "title": "Production & Publishing", "workflow": "creative", "tasks": [
+      {"id": "batch", "label": "Create a small batch of posts"},
+      {"id": "facts", "label": "Check information is correct"},
+      {"id": "looks", "label": "Check how posts look"},
+      {"id": "media", "label": "Prepare images and videos"},
+      {"id": "captions", "label": "Write captions and hashtags"},
+      {"id": "schedule", "label": "Prepare posting schedule"},
+      {"id": "accounts", "label": "Connect social media accounts"}]},
+    {"id": "04", "title": "Intelligence", "workflow": "operations", "ongoing": true, "tasks": [
+      {"id": "publish", "label": "Publish scheduled posts"},
+      {"id": "engagement", "label": "Track views, likes and shares"},
+      {"id": "sales", "label": "Track website visits and sales"},
+      {"id": "daily", "label": "Save daily results"}]},
+    {"id": "05", "title": "Evolution", "workflow": "creative", "tasks": [
+      {"id": "best", "label": "Find the best-performing styles"},
+      {"id": "weak", "label": "Identify unsuccessful styles"},
+      {"id": "improve", "label": "Improve successful designs"},
+      {"id": "explore", "label": "Explore new styles"},
+      {"id": "next", "label": "Prepare next month's content"}]}
+  ],
+  "checkpoints": [
+    {"id": "CP1", "title": "Initial instructions", "before": "01"},
+    {"id": "CP2", "title": "Approve example designs", "before": "03"},
+    {"id": "CP3", "title": "Approve publishing", "before": "04"},
+    {"id": "CP4", "title": "Approve next cycle", "after": "05"}
+  ],
+  "defaults": {
+    "references_per_style": [5, 10], "examples_per_style": 3, "batch_per_style": 10,
+    "revision_rounds": 3, "max_attempts": 3, "lease_seconds": 900, "stale_seconds": 1800,
+    "windows_hours": {"24h": 24, "7d": 168, "30d": 720},
+    "allocation": {"proven": 70, "evolved": 20, "new": 10},
+    "minimum_posts_to_judge": 5, "usage_stop_percent": 90, "parallel_agents": 2
+  }
+}

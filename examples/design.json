@@ -1,0 +1,57 @@
+{
+  "project": "Liel Engines",
+  "rules": [
+    "Use dark ink for text on lime.",
+    "Keep input and output labels visible."
+  ],
+  "outputs": {
+    "public-website": [
+      "Use a single headline and a numbered index."
+    ],
+    "social-media": [
+      "Keep the claim visible without the caption."
+    ],
+    "general-documents": [
+      "Print on white."
+    ]
+  },
+  "layers": {
+    "primitives": {
+      "typography": {
+        "sans": {
+          "$value": "Arial"
+        }
+      },
+      "radius": {
+        "card": {
+          "$value": "8px"
+        }
+      }
+    },
+    "semantic": {
+      "light": {
+        "brand": {
+          "accent": {
+            "$value": "#B8F36B"
+          },
+          "ink": {
+            "$value": "#14221C"
+          }
+        },
+        "surface": {
+          "paper": {
+            "$value": "#FFFFFF"
+          },
+          "wash": {
+            "$value": "#F2F5EF"
+          }
+        }
+      }
+    },
+    "print": {
+      "paper": {
+        "$value": "A4"
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore four offline Python engines for evidence review, design tokens, editorial checks and HTML analysis.">
+<title>Liel Engines · Offline developer preview</title>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="cases.js"></script>
+<script defer src="explore.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="word" href="#main"><b aria-hidden="true">L</b> Liel Engines</a>
+<nav aria-label="Main"><a href="#explore">Engines</a><a href="#workflow">Workflow</a><a href="#start">Quick start</a><a href="https://github.com/nyliel/liel-engines">GitHub ↗</a></nav></header>
+<main id="main">
+<section class="hero">
+<div><small>Python 3.11+ &nbsp; / &nbsp; Developer preview &nbsp; 0.1.0</small>
+<h1>Liel Engines</h1>
+<p>Check a claim, apply a visual identity, review a post or inspect a page. Four independent Python tools make those decisions visible.</p>
+<a class="button" href="#explore">Explore the engines ↓</a> <a class="secondary" href="#start">Run locally</a></div>
+<img src="stack.svg" alt="" width="480" height="350">
+</section>
+<section id="explore"><small>01 &nbsp; / &nbsp; Engine explorer</small><h2>Inspect a sample run</h2>
+<p>Switch engines to compare recorded CLI results. All examples use fictional data.</p>
+<div class="controls" aria-label="Choose an engine" role="group">
+<button aria-pressed="true">Research</button><button aria-pressed="false">Design</button><button aria-pressed="false">Media</button><button aria-pressed="false">Discovery</button></div>
+<noscript>Enable JavaScript for sample runs. The command line works offline.</noscript>
+<div id="description" aria-live="polite"></div>
+<div class="panes"><div><small>Input / JSON</small><pre tabindex="0" aria-label="Input"></pre></div><div><small>Output / JSON</small><pre tabindex="0" aria-label="Output"></pre></div></div>
+</section>
+<section id="workflow"><small>02 &nbsp; / &nbsp; Worked example</small><h2>From inventory to draft</h2>
+<div class="split"><div><ol>
+<li><strong>Research checks the claim</strong><p>The sample inventory says 24 varieties. A numeric mismatch or a failed verdict stops this demo.</p></li>
+<li><strong>Design supplies the palette</strong><p>The same profile supplies the ink and accent colours for this site and the proof.</p></li>
+<li><strong>Media prepares a proof</strong><p>Caption and contrast checks run before a small SVG renderer makes the card. A person decides what to publish.</p></li></ol>
+<p>Run <code>python demo.py</code> to reproduce this handoff. Discovery runs separately on an HTML example.</p></div>
+<figure><img src="proof.svg" alt="Draft community bulletin. The spring collection contains 24 seed varieties."><figcaption>Generated proof · Requires human review</figcaption></figure></div>
+</section>
+<section id="start"><small>03 &nbsp; / &nbsp; Quick start</small><h2>Run an engine locally</h2>
+<p>Use Python 3.11 or later. No API keys, accounts or package installs required.</p>
+<pre>git clone https://github.com/nyliel/liel-engines.git
+cd liel-engines
+python liel.py research
+python -m unittest discover -s tests</pre>
+<p>Replace <code>research</code> with <code>design</code>, <code>media</code> or <code>discovery</code>. Add a JSON path to check your own input.</p>
+<a href="https://github.com/nyliel/liel-engines/tree/main/docs">Technical documentation ↗</a></section>
+</main><footer>Liel Engines &nbsp; / &nbsp; 0.1.0 &nbsp; · &nbsp; Offline developer preview</footer>
+</body></html>

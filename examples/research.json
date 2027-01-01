@@ -1,0 +1,17 @@
+{
+  "objective": "Compare the spring seed collection claim with inventory evidence and investigate any mismatch in the number of varieties.",
+  "claim": "The spring collection contains 24 seed varieties.",
+  "as_of": "2026-05-20",
+  "ttl_days": 90,
+  "sources": [
+    {
+      "source_id": "catalogue",
+      "title": "Sample inventory",
+      "url_or_path": "fixture:inventory",
+      "source_type": "dataset",
+      "publication_date": "2026-05-01",
+      "exists_verified": true,
+      "excerpt": "The spring collection contains 24 seed varieties."
+    }
+  ]
+}

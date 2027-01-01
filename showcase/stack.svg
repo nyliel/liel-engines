@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 350" fill="none">
+<defs><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="1" fill="#879489"/></pattern></defs>
+<rect width="480" height="350" fill="url(#dots)"/>
+<g stroke="#14221C" stroke-width="1.6" stroke-linejoin="round">
+<g transform="translate(240 264)">
+<path fill="#14221C" d="M-173 0v9L0 86l173-77V0"/>
+<path fill="white" d="M-173 0 0 -77 173 0 0 77Z"/>
+<g transform="matrix(1 .445 -1 .445 0 -77)"><path d="M17 139v20" stroke-width="4"/><path d="M38 139v20" stroke-width="4"/><path d="M59 139v20" stroke-width="4"/><path d="M80 139v20" stroke-width="4"/><path d="M101 139v20" stroke-width="4"/><path d="M122 139v20" stroke-width="4"/><path d="M143 139v20" stroke-width="4"/></g></g>
+<g transform="translate(240 204)">
+<path fill="#14221C" d="M-173 0v9L0 86l173-77V0"/>
+<path fill="white" d="M-173 0 0 -77 173 0 0 77Z"/>
+<g transform="matrix(1 .445 -1 .445 0 -77)"><path d="M17 139v20" stroke-width="4"/><path d="M38 139v20" stroke-width="4"/><path d="M59 139v20" stroke-width="4"/><path d="M80 139v20" stroke-width="4"/><path d="M101 139v20" stroke-width="4"/><path d="M122 139v20" stroke-width="4"/><path d="M143 139v20" stroke-width="4"/></g></g>
+<g transform="translate(240 144)">
+<path fill="#14221C" d="M-173 0v9L0 86l173-77V0"/>
+<path fill="white" d="M-173 0 0 -77 173 0 0 77Z"/>
+<g transform="matrix(1 .445 -1 .445 0 -77)"><path d="M17 139v20" stroke-width="4"/><path d="M38 139v20" stroke-width="4"/><path d="M59 139v20" stroke-width="4"/><path d="M80 139v20" stroke-width="4"/><path d="M101 139v20" stroke-width="4"/><path d="M122 139v20" stroke-width="4"/><path d="M143 139v20" stroke-width="4"/></g></g>
+<g transform="translate(240 84)">
+<path fill="#14221C" d="M-173 0v9L0 86l173-77V0"/>
+<path fill="#B8F36B" d="M-173 0 0 -77 173 0 0 77Z"/>
+<g transform="matrix(1 .445 -1 .445 0 -77)"><path d="M30 30v113H143" stroke-width="3"/><path d="M35 30v108H143" stroke-width="3"/><path d="M40 30v103H143" stroke-width="3"/><path d="M45 30v98H143" stroke-width="3"/><path d="M50 30v93H143" stroke-width="3"/><path d="M55 30v88H143" stroke-width="3"/><path d="M60 30v83H143" stroke-width="3"/><path d="M65 30v78H143" stroke-width="3"/><path d="M70 30v73H143" stroke-width="3"/><path d="M75 30v68H143" stroke-width="3"/><path d="M80 30v63H143" stroke-width="3"/><path d="M85 30v58H143" stroke-width="3"/></g></g></g></svg>
